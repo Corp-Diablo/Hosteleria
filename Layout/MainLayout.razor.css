@@ -40,3 +40,13 @@
     opacity: 0.45;
     filter: blur(0.4px);
 }
+.aviso-desarrollo {
+    background-color: #fff3cd;
+    color: #664d03;
+    text-align: center;
+    padding: 10px 15px;
+    font-size: 0.85rem;
+    border-radius: 8px;
+    margin: 15px auto;
+    max-width: 900px;
+}
