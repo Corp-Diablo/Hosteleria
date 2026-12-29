@@ -1,0 +1,42 @@
+/* =====================================
+   ESTRUCTURA GENERAL
+===================================== */
+
+.estructura-app {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.contenido-principal {
+    flex: 1;
+}
+
+/* =====================================
+   COPYRIGHT - CORP.DIABLO
+===================================== */
+
+.pie-pagina {
+    padding: 15px;
+    text-align: center;
+    background-color: #f8f8f8;
+    border-top: 1px solid #e5e5e5;
+}
+
+.copyright {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    color: #777;
+    font-size: 12px;
+}
+
+.logo-copyright {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    opacity: 0.45;
+    filter: blur(0.4px);
+}

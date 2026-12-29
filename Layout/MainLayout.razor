@@ -1,0 +1,26 @@
+﻿@inherits LayoutComponentBase
+
+<div class="estructura-app">
+
+    <main class="contenido-principal">
+        @Body
+    </main>
+
+    <footer class="pie-pagina">
+
+        <div class="copyright">
+
+            <img src="ico/logos/corpdiablo.png"
+                 alt="Corp.Diablo"
+                 class="logo-copyright" />
+
+            <span>
+                © @DateTime.Now.Year Corp.Diablo
+                · Todos los derechos reservados
+            </span>
+
+        </div>
+
+    </footer>
+
+</div>

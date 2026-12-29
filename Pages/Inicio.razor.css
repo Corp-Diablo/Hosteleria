@@ -1,0 +1,240 @@
+/* =====================================
+   INICIO - HOSTELERÍA
+===================================== */
+
+/* =====================================
+   CONTENEDOR PRINCIPAL
+===================================== */
+
+.inicio-contenedor {
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 30px 20px;
+    box-sizing: border-box;
+    color: #34495e;
+}
+
+/* =====================================
+   CABECERA
+===================================== */
+
+.inicio-cabecera {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.inicio-logo {
+    display: block;
+    width: 110px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto 15px;
+    border-radius: 15px;
+}
+
+.inicio-cabecera h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.inicio-cabecera p {
+    color: #666;
+    font-size: 1.1rem;
+}
+
+/* =====================================
+   DISTRIBUCIÓN DE TARJETAS
+===================================== */
+
+.inicio-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+/* =====================================
+   TARJETAS
+===================================== */
+
+.categoria-tarjeta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    padding: 22px 15px;
+    box-sizing: border-box;
+    background: #ffffff;
+    border: 1px solid #e5e9ed;
+    border-radius: 18px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    color: #34495e;
+    text-decoration: none;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .categoria-tarjeta:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+    }
+
+/* =====================================
+   IMÁGENES
+===================================== */
+
+.categoria-imagen {
+    display: block;
+    width: 150px;
+    max-width: 100%;
+    height: 150px;
+    object-fit: contain;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+/* =====================================
+   TÍTULOS Y TEXTOS
+===================================== */
+
+.categoria-tarjeta h2 {
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+    color: #34495e;
+}
+
+.categoria-tarjeta p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #666;
+    flex-grow: 1;
+}
+
+/* =====================================
+   ESTADO DE DESARROLLO
+===================================== */
+
+.categoria-estado {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 8px 18px;
+    border-radius: 20px;
+    background: #edf2f6;
+    color: #607d8b;
+    font-size: 0.85rem;
+}
+
+/* =====================================
+   TARJETAS COMO BOTONES
+===================================== */
+
+.categoria-enlace {
+    color: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+    .categoria-enlace:link,
+    .categoria-enlace:visited {
+        color: #34495e;
+        text-decoration: none;
+    }
+
+    .categoria-enlace:hover {
+        color: #34495e;
+        text-decoration: none;
+    }
+
+    .categoria-enlace:focus-visible {
+        outline: 3px solid #7599b8;
+        outline-offset: 4px;
+    }
+
+    .categoria-enlace:active {
+        transform: scale(0.98);
+    }
+
+/* =====================================
+   NAVEGACIÓN
+===================================== */
+
+.inicio-navegacion {
+    text-align: center;
+    margin-top: 35px;
+}
+
+.inicio-boton {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #34495e;
+    color: white;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+
+    .inicio-boton:hover {
+        background: #526b82;
+        color: white;
+    }
+
+    .inicio-boton:focus-visible {
+        outline: 3px solid #7599b8;
+        outline-offset: 4px;
+    }
+
+/* =====================================
+   TABLETS
+===================================== */
+
+@media (max-width: 1000px) {
+
+    .inicio-tarjetas {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* =====================================
+   MÓVILES
+===================================== */
+
+@media (max-width: 600px) {
+
+    .inicio-contenedor {
+        padding: 20px 12px;
+    }
+
+    .inicio-tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+    .inicio-logo {
+        width: 90px;
+    }
+
+    .categoria-imagen {
+        width: 130px;
+        height: 130px;
+    }
+}
+
+/* =====================================
+   ACCESIBILIDAD
+   REDUCIR ANIMACIONES
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .categoria-tarjeta,
+    .categoria-enlace,
+    .inicio-boton {
+        transition: none;
+    }
+}

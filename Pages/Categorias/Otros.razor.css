@@ -1,0 +1,45 @@
+/* CSS for Otros component */
+.categoria-tarjeta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    padding: 22px 15px;
+    background: #ffffff;
+    border: 1px solid #e5e9ed;
+    border-radius: 18px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    color: #34495e;
+    text-decoration: none;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    width: 100%;
+    max-width: 900px;
+    margin: 20px auto;
+}
+
+    .categoria-tarjeta:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+    }
+
+/* Evitar el color morado de los enlaces visitados */
+a.categoria-tarjeta:link,
+a.categoria-tarjeta:visited {
+    color: #34495e;
+    text-decoration: none;
+}
+
+/* Mantener el estilo al pasar el ratón */
+a.categoria-tarjeta:hover {
+    color: #34495e;
+    text-decoration: none;
+}
+
+/* Accesibilidad con teclado */
+a.categoria-tarjeta:focus-visible {
+    outline: 3px solid #345b80;
+    outline-offset: 3px;
+}

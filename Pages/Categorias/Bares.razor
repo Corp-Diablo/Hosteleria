@@ -1,0 +1,106 @@
+﻿@page "/bares"
+
+<div class="inicio-tarjetas">
+
+    <!-- Bares -->
+    <a href="/bares" class="categoria-tarjeta categoria-enlace">
+
+        <img src="ico/logos/bar.png"
+             alt="Bares"
+             class="categoria-imagen" />
+
+        <h2>Bares</h2>
+
+        <p>
+            Soluciones personalizadas<br />
+            para bares.
+        </p>
+
+        <span class="categoria-estado">
+            En desarrollo
+        </span>
+
+    </a>
+
+</div>
+
+<!-- Nuestra carta -->
+<div class="carta-contenedor">
+
+    <h2>Nuestra carta</h2>
+
+    <img src="ico/logos/carta.png"
+         alt="Carta del restaurante"
+         class="carta-imagen" />
+
+    <button type="button"
+            class="carta-boton"
+            @onclick="AbrirPopup">
+
+        Ver nuestra carta
+
+    </button>
+
+</div>
+
+<!-- Popup -->
+@if (mostrarPopup)
+{
+    <div class="popup-fondo" @onclick="CerrarPopup">
+
+        <div class="popup-contenido"
+             role="dialog"
+             aria-modal="true"
+             aria-label="Seleccionar formato de carta"
+             @onclick:stopPropagation="true">
+
+            <button type="button"
+                    class="popup-cerrar"
+                    aria-label="Cerrar"
+                    @onclick="CerrarPopup">
+                ✕
+            </button>
+
+            <h2>¿Cómo quieres ver nuestra carta?</h2>
+
+            <div class="popup-opciones">
+
+                <!-- Carta digital -->
+                <a href="/carta-digital"
+                   class="popup-boton">
+                    📖 Carta digital
+                </a>
+
+                <!-- Carta PDF -->
+                <a href="cartas/carta.pdf"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="popup-boton"
+                   @onclick="CerrarPopup">
+
+                    📄 Carta en PDF
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+}
+
+@code {
+
+    private bool mostrarPopup = false;
+
+    private void AbrirPopup()
+    {
+        mostrarPopup = true;
+    }
+
+    private void CerrarPopup()
+    {
+        mostrarPopup = false;
+    }
+
+}

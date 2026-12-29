@@ -1,0 +1,62 @@
+name: Deploy Blazor WASM
+
+on:
+  push:
+    branches:
+      - master
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup .NET 10
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+
+      # Preparar los archivos antes de publicar
+      - name: Prepare GitHub Pages
+        run: |
+          sed -i 's|<base href="/" />|<base href="/Hosteleria/" />|g' wwwroot/index.html
+          cp wwwroot/index.html wwwroot/404.html
+
+      # Publicar Blazor WebAssembly
+      - name: Publish
+        run: dotnet publish Hosteleria.csproj -c Release -o publish
+
+      # Evitar que GitHub Pages procese archivos con Jekyll
+      - name: Disable Jekyll
+        run: touch publish/wwwroot/.nojekyll
+
+      # Configurar GitHub Pages
+      - uses: actions/configure-pages@v5
+
+      # Subir archivos publicados
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: publish/wwwroot
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

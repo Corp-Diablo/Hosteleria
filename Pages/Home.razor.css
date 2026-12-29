@@ -1,0 +1,160 @@
+/* CSS for Home component */
+/* =========================================
+   HOME - HOSTELERÍA
+   PÁGINA DE BIENVENIDA
+========================================= */
+
+.home-contenedor {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 35px 20px;
+    box-sizing: border-box;
+    color: #34495e;
+}
+
+/* =========================================
+   CABECERA
+========================================= */
+
+.home-cabecera {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.home-logo {
+    display: block;
+    width: 160px;
+    max-width: 80%;
+    height: auto;
+    margin: 0 auto 20px;
+    border-radius: 15px;
+}
+
+.home-cabecera h1 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: #34495e;
+}
+
+.home-subtitulo {
+    font-size: 1.2rem;
+    color: #666;
+    font-style: italic;
+}
+
+/* =========================================
+   PRESENTACIÓN
+========================================= */
+
+.home-presentacion {
+    max-width: 850px;
+    margin: 0 auto 45px;
+    padding: 30px;
+    background: #f8fafc;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+    .home-presentacion h2 {
+        margin-bottom: 20px;
+        color: #34495e;
+    }
+
+    .home-presentacion p {
+        font-size: 1.05rem;
+        line-height: 1.8;
+        color: #555;
+    }
+
+/* =========================================
+   MENSAJE INFERIOR
+========================================= */
+
+.home-mensaje {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+    .home-mensaje h2 {
+        color: #34495e;
+        margin-bottom: 15px;
+    }
+
+    .home-mensaje p {
+        color: #666;
+        margin-bottom: 25px;
+    }
+
+.home-desarrollo {
+    display: inline-block;
+    padding: 10px 22px;
+    border-radius: 25px;
+    background: #e8eef3;
+    color: #526b7d;
+    font-size: 0.9rem;
+}
+
+/* =========================================
+   DISPOSITIVOS PEQUEÑOS
+========================================= */
+
+@media (max-width: 600px) {
+
+    .home-contenedor {
+        padding: 20px 12px;
+    }
+
+    .home-logo {
+        width: 130px;
+    }
+
+    .home-cabecera h1 {
+        font-size: 1.6rem;
+    }
+
+    .home-subtitulo {
+        font-size: 1rem;
+    }
+
+    .home-presentacion {
+        padding: 20px 15px;
+    }
+
+        .home-presentacion p {
+            font-size: 1rem;
+        }
+}
+/* =====================================
+   BOTÓN INICIAR
+===================================== */
+
+.home-navegacion {
+    display: flex;
+    justify-content: center;
+    margin: 30px 0;
+}
+
+.home-boton-iniciar {
+    display: inline-block;
+    padding: 14px 45px;
+    background: #34495e;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 30px;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: background 0.2s ease;
+}
+
+    .home-boton-iniciar:hover {
+        background: #526b82;
+        color: white;
+    }
+
+    .home-boton-iniciar:focus-visible {
+        outline: 3px solid #7599b8;
+        outline-offset: 3px;
+    }
